@@ -1,0 +1,396 @@
+Privacy Policy — Color Picker Pro
+
+Last updated: June 27, 2026
+
+Color Picker Pro ("the Extension," "we," "us") is a Chrome browser extension that helps you sample colors from webpages, copy color values, check contrast, and save a local history of recent picks.
+
+This Privacy Policy explains what information the Extension handles, how that information is used, and your choices. By installing or using Color Picker Pro, you agree to this policy.
+
+
+
+Summary
+
+
+
+
+
+All core functionality runs locally in your browser.
+
+
+
+We do not sell, rent, or share your data with third parties.
+
+
+
+We do not use analytics, advertising, or remote servers.
+
+
+
+We do not require an account or collect personally identifiable information.
+
+
+
+You can clear your color history at any time from the Extension side panel.
+
+
+
+
+
+Information the Extension Handles
+
+
+
+1. Color values you pick
+
+When you use the eyedropper, the Extension reads the color of the pixel you click and may store:
+
+
+
+
+
+HEX, RGB, and HSL values  
+
+
+
+The date and time the color was picked  
+
+
+
+The URL of the webpage where you picked the color (stored as metadata with that color entry)
+
+This history is saved in Chrome local storage on your device (up to 24 recent colors). It is used only to show your recent picks inside the Extension.
+
+2. Temporary pick session data
+
+While a color pick is in progress, the Extension may store short-lived session data in Chrome session storage, such as:
+
+
+
+
+
+Which tab is being picked from  
+
+
+
+Whether a pick is currently active
+
+This data is temporary and is cleared when a pick completes, is cancelled, or times out.
+
+3. Visible tab screenshot (temporary)
+
+When you click "Pick color from page," the Extension captures a screenshot of the currently visible area of the active tab so it can sample pixel colors where you click.
+
+
+
+
+
+The screenshot is processed locally to power the eyedropper.  
+
+
+
+It is not uploaded to any server.  
+
+
+
+It is not stored in your color history.  
+
+
+
+It exists only for the duration of the active pick session.
+
+
+
+4. Contrast checker inputs
+
+If you use the contrast checker, the foreground and background colors you select are used only inside the Extension UI to calculate and display a contrast ratio. These checker settings are not sent anywhere.
+
+
+
+
+
+Information We Do Not Collect
+
+Color Picker Pro does not collect:
+
+
+
+
+
+Your name, email address, or other personally identifiable information  
+
+
+
+Passwords, credentials, or authentication data  
+
+
+
+Health, financial, or payment information  
+
+
+
+Emails, messages, or other personal communications  
+
+
+
+Your location or GPS data  
+
+
+
+A log of your browsing history across sites  
+
+
+
+Keystrokes, mouse movements, or general activity monitoring outside of an active color pick  
+
+
+
+Analytics or usage telemetry
+
+We do not use cookies or similar tracking technologies for advertising or profiling.
+
+
+
+
+
+How Information Is Used
+
+Information handled by the Extension is used only to:
+
+
+
+
+
+Display the eyedropper and sample the color you select
+
+
+
+Show color values and let you copy them
+
+
+
+Calculate WCAG contrast ratios
+
+
+
+Maintain your local color history
+
+
+
+Keep the pick workflow running until you finish or cancel
+
+We do not use your data for purposes unrelated to color picking and related color utilities.
+
+
+
+
+
+Data Storage and Retention
+
+
+
+
+
+
+
+Data
+
+
+
+Where stored
+
+
+
+Retention
+
+
+
+
+
+Color history
+
+
+
+chrome.storage.local on your device
+
+
+
+Until you clear history or uninstall the Extension
+
+
+
+
+
+Pick session state
+
+
+
+chrome.storage.session
+
+
+
+Until pick completes, is cancelled, or times out
+
+
+
+
+
+Tab screenshot
+
+
+
+In memory during active pick
+
+
+
+Discarded after the pick ends
+
+All storage stays on your device within Chrome's extension storage APIs. We do not operate cloud storage or external databases for this Extension.
+
+
+
+
+
+Data Sharing and Third Parties
+
+We do not:
+
+
+
+
+
+Sell or rent user data  
+
+
+
+Transfer user data to third parties for advertising or marketing  
+
+
+
+Use user data to determine creditworthiness or for lending purposes  
+
+
+
+Share data with data brokers
+
+The Extension does not connect to external APIs or remote code sources. All packaged code runs from the Extension files installed in your browser.
+
+
+
+
+
+Permissions and Why They Are Needed
+
+Color Picker Pro requests Chrome permissions solely to provide its features:
+
+
+
+
+
+activeTab — Access the tab you are picking from, only when you start a pick  
+
+
+
+storage — Save your local color history and temporary pick state  
+
+
+
+scripting — Inject the eyedropper overlay when you start a pick  
+
+
+
+sidePanel — Show the Extension UI in Chrome's side panel  
+
+
+
+Host access (<all_urls>) — Allow color picking on webpages you visit when you explicitly request a pick
+
+These permissions are not used for background monitoring or unrelated purposes.
+
+
+
+
+
+Your Choices and Controls
+
+You can:
+
+
+
+
+
+Clear history using the Clear button in the Extension side panel  
+
+
+
+Cancel an active pick using the Cancel button or the Esc key  
+
+
+
+Uninstall the Extension at any time via chrome://extensions, which removes locally stored Extension data
+
+Because data is stored locally, uninstalling the Extension is the most complete way to remove all stored color history associated with it.
+
+
+
+
+
+Children's Privacy
+
+Color Picker Pro is not directed at children under 13, and we do not knowingly collect personal information from anyone.
+
+
+
+
+
+Changes to This Policy
+
+We may update this Privacy Policy from time to time. If we do, we will revise the Last updated date at the top of this document. Continued use of the Extension after changes are posted constitutes acceptance of the updated policy.
+
+For significant changes, we may also update the Chrome Web Store listing or release notes.
+
+
+
+
+
+Contact
+
+If you have questions about this Privacy Policy or Color Picker Pro, contact:
+
+Color picker pro
+Email: harborworksdigital@gmail.com
+GitHub: https://github.com/n0social/color-picker-pro
+
+
+
+
+
+Chrome Web Store Data Disclosure
+
+In accordance with Chrome Web Store Developer Program Policies, Color Picker Pro:
+
+
+
+
+
+Processes website content only as needed for the eyedropper (temporary visible-tab screenshot and pixel color sampling)  
+
+
+
+Stores picked color values and the associated page URL locally when you save a color to history  
+
+
+
+Does not collect personally identifiable information, web browsing history lists, user activity logs, or location data  
+
+
+
+Does not sell or transfer user data to third parties  
+
+
+
+Does not use user data for unrelated purposes  
+
+
+
+Does not use user data for creditworthiness or lending purposes
+
